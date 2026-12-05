@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wedding Package Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="form-section">
+
+            <input type="number" id="packageid" placeholder="Package ID" readonly>
+
+            <input type="text" id="PackageName" placeholder="Package Name">
+
+            <input type="text" id="VenueType" placeholder="Venue Type">
+
+            <input type="text" id="DecorationType" placeholder="Decoration Type">
+
+            <input type="number" id="guestCapacity" placeholder="Guest Capacity">
+
+            <input type="number" id="CateringCost" placeholder="Catering Cost">
+
+            <input type="number" id="DecorationCost" placeholder="Decoration Cost">
+
+            <input type="number" id="TotalPackagePrice" placeholder="Total Package Price">
+
+            <div class="buttons">
+
+                <button onclick="addPackage()">POST - Add</button>
+
+                <button onclick="updatePackage()">PUT - Update</button>
+
+                <button onclick="clearForm()">Clear</button>
+
+            </div>
+
+        </div>
+
+        <div class="details-section">
+
+            <h2>Wedding Package Details</h2>
+
+            <button class="get-btn" onclick="getPackages()">
+                GET - View Packages
+            </button>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Package ID</th>
+                            <th>Package Name</th>
+                            <th>Venue Type</th>
+                            <th>Decoration Type</th>
+                            <th>Guest Capacity</th>
+                            <th>Catering Cost</th>
+                            <th>Decoration Cost</th>
+                            <th>Total Package Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="packageTable"></tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
